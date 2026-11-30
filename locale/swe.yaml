@@ -16,6 +16,8 @@ mink.link.url: https://sprakbanken.se/plattformar/mink
 
 msd.menu: Visa morfosyntaktiska deskriptorer
 
+pos.complement: komplement
+
 result.formatter.copy_row: Kopiera rad
 
 result.sidebar.search.complemgram: Sök samman­sättningar med

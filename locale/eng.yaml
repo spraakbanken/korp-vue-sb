@@ -16,6 +16,8 @@ mink.link.url: https://sprakbanken.se/en/platforms/mink
 
 msd.menu: Show morpho-syntactic descriptors
 
+pos.complement: complement
+
 result.formatter.copy_row: Copy row
 
 result.sidebar.search.complemgram: Find compounds with

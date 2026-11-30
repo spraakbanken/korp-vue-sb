@@ -207,6 +207,7 @@ word_picture_conf:
     - - _
       - rel: preposition_rel
         color: "#edfcd5"
+        alt_label: pos.complement
 
 default_overview_context: 1 sentence
 default_reading_context: 1 paragraph
