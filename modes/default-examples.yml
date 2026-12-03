@@ -45,7 +45,7 @@
 - label: '"Bil" som efterled i medicinska texter'
   params:
     suffix: 1
-    search: lemgram|bil..nn.1`
+    search: lemgram|bil..nn.1
     corpus: [medical]
 - label: Ordet "örfil" i finlandssvenska texter
   params:
